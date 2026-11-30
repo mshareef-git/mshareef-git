@@ -1,115 +1,77 @@
-
-<img width="1400" height="800" alt="wallhaven-pokg2e" src="https://github.com/user-attachments/assets/1984e40a-7320-4309-b36b-be6541fd06da" />
-
-
 <div align="center">
 
-<img src="assets/banner.svg" alt="Shareef terminal banner" width="100%" />
+<img src="assets/banner.png" alt="Shref Engineer banner" width="100%" />
+<img src="assets/redline.svg" alt="" width="100%" />
 
-<br>
+<br />
 
-<a href="https://github.com/mshareef-git">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=FABD2F&center=true&vCenter=true&width=720&height=40&lines=AI+%26+Data+Science+Engineering;Open+Source+%E2%80%A2+Love+building+things;build+%E2%86%92+learn+%E2%86%92+experiment+%E2%86%92+repeat" alt="Typing SVG" />
-</a>
+<img src="assets/character.png" alt="Shareef character" width="27%" />
+<img src="assets/intro.svg" alt="Hi, I'm Shareef. I'm studying AI and Data Science Engineering. I like solving real-life problems with code and data (actually). I'm curious about new ideas and learn best by building things. In my free time, I explore open-source projects and contribute where I can." width="69%" />
 
-<br><br>
+<br />
 
-<img src="https://komarev.com/ghpvc/?username=mshareef-git&label=VIEWS&color=fabd2f&labelColor=282828&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/mshareef-git?style=for-the-badge&logo=github&logoColor=ebdbb2&labelColor=282828&color=b8bb26" />
-<img src="https://img.shields.io/github/stars/mshareef-git?style=for-the-badge&logo=github&logoColor=ebdbb2&labelColor=282828&color=fe8019" />
-
-<br><br>
-
-<a href="https://linkedin.com/in/mohammed-shareef-aa16b438b"><img src="https://img.shields.io/badge/LINKEDIN-83a598?style=for-the-badge&logo=linkedin&logoColor=282828" /></a>
-<a href="mailto:mohammed.shareef.work@gmail.com"><img src="https://img.shields.io/badge/EMAIL-fb4934?style=for-the-badge&logo=gmail&logoColor=282828" /></a>
+<a href="https://github.com/mshareef-git"><img src="https://img.shields.io/github/followers/mshareef-git?style=for-the-badge&label=FOLLOWERS&labelColor=111111&color=E32222&logo=github&logoColor=white" alt="GitHub followers" /></a>
+<a href="https://github.com/mshareef-git?tab=repositories"><img src="https://img.shields.io/github/stars/mshareef-git?style=for-the-badge&label=STARS&labelColor=111111&color=E32222&logo=github&logoColor=white" alt="GitHub stars" /></a>
+<a href="https://linkedin.com/in/mohammed-shareef-aa16b438b"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:mohammed.shareef.work@gmail.com"><img src="https://img.shields.io/badge/EMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" />
+<br />
 
-## `~/stack`
+<img src="assets/heading-stack.svg" alt="01 / Toolkit" width="100%" />
+
+| | |
+|:--|:--|
+| **LANGUAGES** | ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-111111?style=flat-square&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=white) |
+| **DATA & ML** | ![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-111111?style=flat-square&logo=scikitlearn&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-111111?style=flat-square&logo=postgresql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=white) |
+| **BUILD & TOOLS** | ![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white) ![QML](https://img.shields.io/badge/QML-111111?style=flat-square&logo=qt&logoColor=white) ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-111111?style=flat-square&logo=json&logoColor=white) ![Omarchy](https://img.shields.io/badge/Omarchy-111111?style=flat-square&logo=linux&logoColor=white) |
+
+<br />
+
+<img src="assets/heading-projects.svg" alt="02 / Selected work" width="100%" />
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><b><code>languages</code></b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-fb4934?style=flat-square&logo=python&logoColor=282828" />
-<img src="https://img.shields.io/badge/C++-fe8019?style=flat-square&logo=cplusplus&logoColor=282828" />
-<img src="https://img.shields.io/badge/Java-fabd2f?style=flat-square&logo=openjdk&logoColor=282828" />
-<img src="https://img.shields.io/badge/Bash-b8bb26?style=flat-square&logo=gnubash&logoColor=282828" />
-<img src="https://img.shields.io/badge/HTML-8ec07c?style=flat-square&logo=html5&logoColor=282828" />
-<img src="https://img.shields.io/badge/CSS-83a598?style=flat-square&logo=css3&logoColor=282828" />
-</td>
-</tr>
-<tr>
-<td align="center"><b><code>data</code></b></td>
-<td>
-<img src="https://img.shields.io/badge/Pandas-d3869b?style=flat-square&logo=pandas&logoColor=282828" />
-<img src="https://img.shields.io/badge/MySQL-fb4934?style=flat-square&logo=mysql&logoColor=282828" />
-<img src="https://img.shields.io/badge/PostgreSQL-fe8019?style=flat-square&logo=postgresql&logoColor=282828" />
-<img src="https://img.shields.io/badge/MongoDB-b8bb26?style=flat-square&logo=mongodb&logoColor=282828" />
-</td>
-</tr>
-<tr>
-<td align="center"><b><code>backend</code></b></td>
-<td>
-<img src="https://img.shields.io/badge/Flask-ebdbb2?style=flat-square&logo=flask&logoColor=282828" />
-</td>
-</tr>
-<tr>
-<td align="center"><b><code>tools</code></b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-fe8019?style=flat-square&logo=git&logoColor=282828" />
-<img src="https://img.shields.io/badge/Linux-fabd2f?style=flat-square&logo=linux&logoColor=282828" />
-<img src="https://img.shields.io/badge/Figma-d3869b?style=flat-square&logo=figma&logoColor=282828" />
-</td>
-</tr>
-</table>
+<a href="https://github.com/mshareef-git/omavibes"><img src="assets/project-omavibes.svg" alt="OmaVibes: an Omarchy typing sound widget with soundpacks and local typing analytics" width="49%" /></a>
+<a href="https://github.com/mshareef-git/Indian-Crime-Analytics"><img src="assets/project-crime.svg" alt="India Crime Analytics: interactive Streamlit dashboard for city crime data" width="49%" /></a>
+<a href="https://github.com/mshareef-git/nlp-web-app"><img src="assets/project-nlp.svg" alt="NLP Web App: a Flask app for named entity recognition" width="49%" /></a>
+<a href="https://github.com/monkeytypegame/monkeytype/pull/7764"><img src="assets/project-monkeytype.svg" alt="Open source: contributed 14 mechanical typing soundpacks to Monkeytype" width="49%" /></a>
 
-<br>
+<br />
 
-<img src="assets/focus.svg" width="82%" alt="focus meter" />
+<a href="https://github.com/mshareef-git/omavibes"><img src="https://img.shields.io/github/stars/mshareef-git/omavibes?style=flat-square&label=OMAVIBES%20STARS&labelColor=111111&color=E32222&logo=github&logoColor=white" alt="OmaVibes stars" /></a>
+<a href="https://github.com/mshareef-git/omavibes"><img src="https://img.shields.io/github/forks/mshareef-git/omavibes?style=flat-square&label=FORKS&labelColor=111111&color=E32222&logo=github&logoColor=white" alt="OmaVibes forks" /></a>
 
 </div>
 
-<img src="assets/divider.svg" width="100%" />
+<br />
 
-## `~/stats`
+<img src="assets/heading-stats.svg" alt="03 / By the numbers" width="100%" />
 
 <div align="center">
 
-<img src="assets/gen/stats.svg" width="100%" alt="github stats" />
-<br><br>
-<img src="assets/gen/langs.svg" width="100%" alt="top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=mshareef-git&show_icons=true&hide_border=true&bg_color=111111&title_color=E32222&text_color=FFFFFF&icon_color=E32222&ring_color=E32222&include_all_commits=true" alt="Live GitHub statistics" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mshareef-git&layout=compact&langs_count=8&hide_border=true&bg_color=111111&title_color=E32222&text_color=FFFFFF" alt="Live repository language breakdown" height="170" />
 
 </div>
 
-<img src="assets/divider.svg" width="100%" />
+<br />
 
-## `~/activity`
-
-<div align="center">
-
-<img src="assets/gen/heatmap.svg" width="100%" alt="contribution heatmap" />
-<br><br>
-<img src="assets/gen/activity.svg" width="100%" alt="activity last 30 days" />
-<br><br>
-<img src="assets/gen/snake.svg" width="100%" alt="contribution snake" />
-
-</div>
-
-<img src="assets/divider.svg" width="100%" />
+<img src="assets/heading-activity.svg" alt="04 / Contributions" width="100%" />
 
 <div align="center">
 
-<br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mshareef-git&bg_color=111111&color=FFFFFF&line=E32222&point=FFFFFF&area=true&area_color=E32222&hide_border=true&custom_title=Contribution%20Activity" alt="Live contribution activity graph" width="100%" />
 
-<code>BUILD • LEARN • EXPERIMENT • REPEAT</code>
+<br />
 
-<br><br>
+<img src="https://raw.githubusercontent.com/mshareef-git/mshareef-git/output/snake.svg" alt="Red snake eating white contribution squares" width="100%" />
 
-<sub><code>:wq</code></sub>
+<br />
+
+<img src="assets/redline.svg" alt="" width="100%" />
+
+<sub><b>BUILD &nbsp; / &nbsp; LEARN &nbsp; / &nbsp; CONTRIBUTE</b></sub>
 
 </div>
