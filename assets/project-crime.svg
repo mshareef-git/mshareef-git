@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="194" viewBox="0 0 480 194" role="img">
-
-<rect x="1" y="1" width="478" height="192" rx="13" fill="#111111" stroke="#353535" stroke-width="2"/>
-<path d="M1 59H479" stroke="#353535"/>
-<rect x="16" y="18" width="30" height="24" rx="4" fill="#E32222"/>
-<text x="31" y="35" text-anchor="middle" font-family="'IBM Plex Mono','Berkeley Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="bold" fill="#F5F5F5">02</text>
-<text x="60" y="37" font-family="'IBM Plex Mono','Berkeley Mono','DejaVu Sans Mono',monospace" font-size="19" font-weight="bold" fill="#F5F5F5">INDIA CRIME ANALYTICS</text>
-<text x="23" y="89" font-family="'IBM Plex Mono','Berkeley Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#F5F5F5">Interactive crime data dashboard</text>
-<text x="23" y="111" font-family="'IBM Plex Mono','Berkeley Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#B4B4B4">Maps, filters, and city comparisons</text>
-<path d="M23 140H457" stroke="#353535"/>
-<text x="23" y="169" font-family="'IBM Plex Mono','Berkeley Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="bold" fill="#E32222">PYTHON  /  STREAMLIT</text>
-<path d="M435 164h19m-7-7 7 7-7 7" fill="none" stroke="#E32222" stroke-width="2"/>
-
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="208" viewBox="0 0 330 208"><rect x="1" y="1" width="328" height="206" rx="16" fill="#252a30" stroke="#50565d"/><path d="M20 24H310" stroke="#ed2939" stroke-width="2"/><text x="20" y="62" text-anchor="start" fill="#f2f2f0" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="21" font-weight="bold">India Crime Analytics</text><text x="20" y="101" text-anchor="start" fill="#f2f2f0" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="normal">Interactive exploration of crime</text><text x="20" y="122" text-anchor="start" fill="#f2f2f0" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="normal">data across Indian cities</text><text x="20" y="175" text-anchor="start" fill="#ed2939" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="11" font-weight="bold">PYTHON / STREAMLIT</text><path d="M284 168h25m-7-7 7 7-7 7" fill="none" stroke="#f2f2f0" stroke-width="2"/></svg>

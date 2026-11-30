@@ -1,13 +1,14 @@
-# Publish this profile README
+# Profile deployment
 
-Copy these files into the root of your `mshareef-git/mshareef-git` profile repository:
+The files intended for `mshareef-git/mshareef-git` are:
 
 - `README.md`
-- `assets/` (the whole directory)
+- `assets/`
+- `generate_live.py`
 - `.github/workflows/snake.yml`
 
-Keep the same relative paths. Commit and push the files, then run **Actions → Generate contribution snake → Run workflow** once. The workflow publishes `snake.svg` to an `output` branch and refreshes it daily. The snake image in the README will appear after the first successful run.
+The workflow runs on push, on demand, and daily. It renders current charts from GitHub's API, generates a red snake with a white contribution grid, then commits the resulting SVGs under `assets/live/`.
 
-The stats cards, language breakdown, activity graph, follower count, and star badges load current data from their image services. Their caches mean updates may take a few hours to appear. The project descriptions and toolkit are editable text and SVG assets; they do not update automatically.
+The image files in `assets/live/` begin as clearly labelled first-run placeholders. The first successful workflow run replaces them with actual values. No extra token is required when the repository allows GitHub Actions to write repository contents.
 
-To change text in the custom SVGs, edit `make_assets.py` and run `python make_assets.py`, then commit the regenerated files in `assets/`.
+The source banner and character PNGs in the workspace root are backups; the README uses the copies in `assets/`.
