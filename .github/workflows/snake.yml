@@ -1,28 +1,37 @@
-name: Generate contribution snake
+name: Update profile visuals
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - README.md
+      - generate_live.py
+      - .github/workflows/snake.yml
   schedule:
-    - cron: "15 0 * * *"
+    - cron: "17 2 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  snake:
+  render:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate red snake and white contribution grid
+      - uses: actions/checkout@v4
+      - name: Render charts from GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python generate_live.py
+      - name: Render red contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: mshareef-git
           outputs: |
-            dist/snake.svg?color_snake=#E32222&color_dots=#111111,#F0F0F0,#E1E1E1,#CBCBCB,#FFFFFF
-
-      - name: Publish animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+            assets/live/snake.svg?color_snake=#ed2939&color_dots=#252a30,#fafafa,#e6e6e6,#c9c9c9,#ffffff
+      - name: Save updated visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live
+          git diff --cached --quiet || git commit -m "Refresh profile visuals"
+          git push
