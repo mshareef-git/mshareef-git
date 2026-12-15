@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/banner.png" width="100%" alt="Shref Engineer banner" />
@@ -9,6 +10,10 @@
 <img src="assets/intro.svg" width="70%" alt="Hi, I'm Shareef. I'm studying AI and Data Science Engineering. I like solving real-life problems with code and data (actually). I'm curious about new ideas and learn best by building things. In my free time, I explore open-source projects and contribute where I can." />
 
 <br />
+
+<a href="https://m.shref.workers.dev/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-CC241D?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfolio Website" /></a>
+
+<br /><br />
 
 <a href="https://linkedin.com/in/mohammed-shareef-aa16b438b"><img src="https://img.shields.io/badge/LinkedIn-252A30?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mohammed.shareef.work@gmail.com"><img src="https://img.shields.io/badge/Email-252A30?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
